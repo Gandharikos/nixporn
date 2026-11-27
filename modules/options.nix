@@ -16,7 +16,6 @@ let
   resourcePathType = types.coercedTo types.package toString types.path;
   targetsWithoutGlobalEnable = [
     "qt5ct"
-    "rex"
   ];
   targetsOnlyOnLinux = [
     "cursors"

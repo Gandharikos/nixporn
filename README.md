@@ -79,8 +79,8 @@ The generated XCursor-Pro and GoogleDot packages include matching XCursor and Hy
 
 ## Rex
 
-Set `nixporn.rex.enable = true` alongside `nixporn.enable = true` in Home
-Manager. Rex uses the same theme file as the Ghostty target, even when
+In Home Manager, `nixporn.rex.enable` defaults to `nixporn.enable`. Set it to
+`false` to skip the Rex theme. Rex uses the same theme file as Ghostty, even when
 `nixporn.ghostty.enable = false`. The theme is linked at
 `$XDG_CONFIG_HOME/rex/themes/nixporn-<slug>` (`~/.config` by default), without
 changing Rex's `init.lua` or the app's preferences.
