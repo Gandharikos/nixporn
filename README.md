@@ -77,6 +77,24 @@ The Kanagawa Vimix cursor body, outline, and status colors are generated from th
 The generated XCursor-Pro and GoogleDot packages include matching XCursor and Hyprcursor themes. Their colors can also be changed with package overrides for
 `baseColor`, `outlineColor`, and, for XCursor-Pro, `watchBackgroundColor`.
 
+## Rex
+
+Set `nixporn.rex.enable = true` alongside `nixporn.enable = true` in Home
+Manager. Rex uses the same theme file as the Ghostty target, even when
+`nixporn.ghostty.enable = false`. The theme is linked at
+`$XDG_CONFIG_HOME/rex/themes/nixporn-<slug>` (`~/.config` by default), without
+changing Rex's `init.lua` or the app's preferences.
+
+After applying Home Manager, import the file from **Settings → Themes → Import
+Theme** in Rex. Re-import after changing the palette. For example, with
+Catppuccin Mocha and Rex Remote Control enabled:
+
+```console
+rex -C <client> do client.theme.import path="${XDG_CONFIG_HOME:-$HOME/.config}/rex/themes/nixporn-catppuccin-mocha"
+```
+
+Use `rex client ls` to find the client label.
+
 ## Example
 
 ```nix

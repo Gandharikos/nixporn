@@ -9,12 +9,10 @@ let
   inherit (cfg.colorschemes) tokyonight;
   inherit (tokyonight) slug;
   source = pkgs.nixporn.tokyonight;
-  target = "ghostty";
-  enable = cfg.enable && cfg.colorscheme == "tokyonight" && cfg.${target}.enable;
 in
 {
-  config = lib.mkIf enable {
-    xdg.configFile."ghostty/themes/${slug}".source = "${source}/extras/ghostty/${slug}";
-    programs.ghostty.settings.theme = "light:${slug},dark:${slug}";
+  config.nixporn.ghostty.theme = lib.mkIf (cfg.colorscheme == "tokyonight") {
+    name = slug;
+    source = "${source}/extras/ghostty/${slug}";
   };
 }
