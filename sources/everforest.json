@@ -6,11 +6,11 @@
   },
   "schema": 1,
   "source": {
-    "narHash": "sha256-286paC/KOSs9XU4k9q8DMVsi84V9LGT22Z4RzFKVSbM=",
+    "narHash": "sha256-k3xxlrSfF9cJX/CTus/tsj/jk1iukdOzToGvhevN5/Q=",
     "paletteFiles": [
       "autoload/everforest.vim"
     ],
-    "rev": "85a86eb62409e3ec88713bff3d1b9d7374e112e4",
+    "rev": "755cfac99d7390ca5c23de120a5145267e73f496",
     "source": "package source",
     "url": "github:sainnhe/everforest"
   },

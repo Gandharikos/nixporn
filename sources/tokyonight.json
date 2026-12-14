@@ -6,14 +6,14 @@
   },
   "schema": 1,
   "source": {
-    "narHash": "sha256-a9iRWue7DB7s/wNdxqqB51Jya5P9X6sDftqhdmKggU0=",
+    "narHash": "sha256-j8z5XEsnK8sGxwcMylE2VTs1dsX2N6BsI3z9Xsr1Z5w=",
     "paletteFiles": [
       "extras/lua/tokyonight_day.lua",
       "extras/lua/tokyonight_moon.lua",
       "extras/lua/tokyonight_night.lua",
       "extras/lua/tokyonight_storm.lua"
     ],
-    "rev": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
+    "rev": "d22bc9dfa46761758f9e6a92cec6b490a78f49f8",
     "source": "package source",
     "url": "github:folke/tokyonight.nvim"
   },
